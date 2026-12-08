@@ -2,16 +2,16 @@
 
 A fast, mobile-first site for Commissioner Laura Howse, built as **plain HTML/CSS/JS** — no Node.js, no build step, no admin rights needed. Everything can be edited right in your web browser on github.com, which solves the exact problems that blocked the earlier Next.js/Cursor/Codespaces attempts.
 
-## HANDOFF — for a new Claude chat (read this first; refreshed 11/16/26)
+## HANDOFF — for a new Claude chat (read this first; refreshed 12/7/26)
 
 **Source of truth = this repo (GitHub: Code > Download ZIP), not stored notes, which can be weeks stale.**
 Restore: unzip the repo ZIP Jon uploads -> copy it to /home/claude/howseforcollegedale -> make preview thumbnails
 (images/*.jpg -> preview_imgs/, 560 px wide, q70) -> confirm the state markers below. The sandbox is wiped between chats.
 This repo is PUBLIC and the README is world-readable: keep private, personal and political details out of it.
 
-State markers (they change every update): voting-record.html has 257 vote rows (Yea 250 / Nay 4 / Abstain 1 / Absent 2),
-6 vote-why blocks all filled and 0 "coming soon"; the register in lauras-work.html has 56 rows; the stamp reads
-"Statistics current through November 2026"; Laura's attendance line is 47 of 48 meetings, 6 of 332 roll calls missed;
+State markers (they change every update): voting-record.html has 265 vote rows (Yea 258 / Nay 4 / Abstain 1 / Absent 2),
+6 vote-why blocks all filled and 0 "coming soon"; the register in lauras-work.html has 57 rows; the stamp reads
+"Statistics current through November 2026"; Laura's attendance line is 48 of 49 meetings, 6 of 340 roll calls missed;
 the contact email is lhowse@collegedaletn.gov.
 
 ### Standing rules
@@ -189,28 +189,31 @@ The homepage's "Latest from City Hall" section is removed until there's a first 
     </section>
 ```
 
-## PENDING — next record update (Nov 16 minutes, expected in the ~Nov 30 packet for the Dec 7 meeting)
+## PENDING — next record update (Dec 7 minutes, expected in the ~Dec 21 packet)
 
-- 11/16/26 agenda (packet posted 11/13): Ord #1181 SECOND reading + public hearing (library joins the Tennessee Regional
-  Library System); Ord #1183 SECOND reading + public hearing (Zoning Ordinance Ch. 8, Signs); Res #590 (St. Jude Dream
-  Home fee waiver); Res #592 (2027 Freedom Fest event-coordination bid award); Res #593 (ADA self-certification
-  signer, TDOT); Res #594 (delegating administrative plat review to planning staff); Res #595 (library computer
-  purchase); October finance report; part-time library staff benefits discussion (no vote listed). Add the Nov 16
-  register row only AFTER the meeting is held.
-- WHY-SLOTS: none open. If she votes Nay/Abstain on anything Nov 16, request her note when the row lands.
-- BEER BOARD GAP: the 10/5/26 Beer Board session still has only an agenda posted (no minutes). No rows or register entry
-  yet. When minutes post, add its votes + the meeting + its roll calls, and bump the attendance denominators.
-- Stamp: voting-record.html says "Statistics current through November 2026"; bump to December 2026 when the Nov 16
-  minutes land.
-- Published 11/16/26: the Oct 19 votes (Ord #1181 deferral, Res #587, Res #588, September finance report; Mayor absent,
-  all 4-0) and the Nov 2 votes (Ord #1181 first reading, Ord #1183 first reading, Res #589, 2027 benefits renewal; all
-  5-0). Both meetings' register rows were added. The Oct 19 and Nov 2 consent items show no roll call in the minutes,
-  so only the eight roll calls above were added to the attendance denominator (324 -> 332).
-- Topic calls made 11/16/26 (change if Laura/Jon prefer): Res #587 Iron Rail camera = Roads & Traffic; Res #588 and
-  Res #589 and the benefits renewal = General (matches earlier personnel items); Ord #1183 = Planning & Zoning.
-- Fixed 11/16/26: the "Utilities & Facilities" filter chip had said 9 while 10 rows carry that topic; it now says 10.
-- The 10/26/26 workshop discussed airport funding, the library ordinance and sign-ordinance edits; workshops are not in the
-  ledger or the register.
+- 12/7/26 is the SEATING meeting of the new commission. Its agenda (packet posted 12/3): nominations for Mayor and Vice
+  Mayor (first item); consent: Nov 16 minutes; new business: Chattanooga Blue Bird Society request to install bluebird
+  nesting boxes along the greenways (the city memo spells the representative "Diane Shelly"; the CARE page caption says
+  "Dyane", unresolved); FY26 audit report (draft); part-time library employee benefits; Cambridge Village economic
+  development / bonding request; airport concerns discussion (City Manager). Record only what the approved minutes show as
+  roll calls. Add the Dec 7 register row only AFTER the meeting is held (Laura's attendance runs through the December 2026
+  seating).
+- WHY-SLOTS: none open. If she votes Nay/Abstain on anything Dec 7, request her note when the row lands.
+- BEER BOARD GAP: the 10/5/26 Beer Board session had only an agenda posted as of 11/16/26 (not rechecked 12/7). No rows or
+  register entry yet. When minutes post, add its votes + the meeting + its roll calls, and bump the attendance denominators.
+- Stamp: "Statistics current through <Month Year>" (voting-record.html) is the month of the latest meeting in the record.
+  It says November 2026 (data through Nov 16); bump to December 2026 when the Dec 7 minutes land.
+- Published 12/7/26 from the Dec 7 packet: the Nov 16 votes (8 roll calls, all 5-0, all five present; Laura moved Ord #1183
+  second reading and seconded Res #592, #593, #594, #595). The Nov 16 consent item (Nov 2 minutes) and the adjournment had no
+  roll call. Register row added (57); attendance denominator 332 -> 340. Also fixed the Voting Record link-preview text
+  (og:description), which still mentioned the removed attendance comparison.
+- Topic calls made 12/7/26 (change if Laura/Jon prefer): Res #590 fee waiver = General; Res #592 Freedom Festival bid =
+  Parks & Community (matches the Nov 2025 festival-management row); Res #593 ADA/TDOT = Roads & Traffic; Res #594 plat review
+  and Ord #1183 = Planning & Zoning; Res #595 library computers = Parks & Community; Ord #1181 = Ordinances.
+- Recorder discrepancy: the Nov 16 minutes head the fee waiver "Resolution #590" but the motion text says "#589" (Nov 2's
+  number). The ledger title says #590; the motion text is verbatim. These were draft minutes; recheck the approved version.
+- Not live as of the 12/7/26 zip: the Jay Bowen gallery photo (images/gallery-25.jpg plus its gallery.html block, delivered
+  10/17); the Community CARE page still marks Nov 30 as "next" (manual chips; the next CARE date is Mar 29, 2027).
 ## DECEMBER 2026 — commission transition (SETTLED 9/8/26; revised 10/16/26)
 
 A new commission is seated at the first December commission meeting (Dec 7, 2026). Laura's term runs to 2028.
